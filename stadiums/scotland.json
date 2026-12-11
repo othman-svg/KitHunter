@@ -1,0 +1,218 @@
+[
+  {
+    "club_id": "SCO-0001",
+    "club": "Aberdeen",
+    "stadium": "Pittodrie",
+    "city": "Aberdeen",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": {
+      "file": "Aberdeen PittodrieStadium.jpg",
+      "author": "Martin Le Roy",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Aberdeen_PittodrieStadium.jpg",
+      "status": "source_checked_visual_pending"
+    }
+  },
+  {
+    "club_id": "SCO-0002",
+    "club": "Celtic",
+    "stadium": "Celtic Park",
+    "city": "Glasgow",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": {
+      "file": "Celtic park panorama.jpg",
+      "author": "Guillaume Gogo",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Celtic_park_panorama.jpg",
+      "status": "source_checked_visual_pending"
+    }
+  },
+  {
+    "club_id": "SCO-0003",
+    "club": "Dundee",
+    "stadium": "Dens Park",
+    "city": "Dundee",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0004",
+    "club": "Dundee United",
+    "stadium": "Tannadice Park",
+    "city": "Dundee",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0005",
+    "club": "Falkirk",
+    "stadium": "Falkirk Stadium",
+    "city": "Falkirk",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0006",
+    "club": "Heart of Midlothian",
+    "stadium": "Tynecastle Park",
+    "city": "Edinburgh",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0007",
+    "club": "Hibernian",
+    "stadium": "Easter Road",
+    "city": "Edinburgh",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0008",
+    "club": "Kilmarnock",
+    "stadium": "Rugby Park",
+    "city": "Kilmarnock",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0009",
+    "club": "Motherwell",
+    "stadium": "Fir Park",
+    "city": "Motherwell",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0010",
+    "club": "Rangers",
+    "stadium": "Ibrox Stadium",
+    "city": "Glasgow",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": {
+      "file": "Ibrox Stadium - panoramio.jpg",
+      "author": "pudina",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ibrox_Stadium_-_panoramio.jpg",
+      "status": "source_checked_visual_pending"
+    }
+  },
+  {
+    "club_id": "SCO-0011",
+    "club": "St Johnstone",
+    "stadium": "McDiarmid Park",
+    "city": "Perth",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0012",
+    "club": "St Mirren",
+    "stadium": "St Mirren Park",
+    "city": "Paisley",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0013",
+    "club": "Arbroath",
+    "stadium": "Gayfield Park",
+    "city": "Arbroath",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0014",
+    "club": "Ayr United",
+    "stadium": "Somerset Park",
+    "city": "Ayr",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0015",
+    "club": "Dunfermline Athletic",
+    "stadium": "East End Park",
+    "city": "Dunfermline",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0016",
+    "club": "Greenock Morton",
+    "stadium": "Cappielow Park",
+    "city": "Greenock",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0017",
+    "club": "Inverness Caledonian Thistle",
+    "stadium": "Caledonian Stadium",
+    "city": "Inverness",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0018",
+    "club": "Livingston",
+    "stadium": "Almondvale Stadium",
+    "city": "Livingston",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0019",
+    "club": "Partick Thistle",
+    "stadium": "Firhill Stadium",
+    "city": "Glasgow",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0020",
+    "club": "Queen's Park",
+    "stadium": "Lesser Hampden",
+    "city": "Glasgow",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0021",
+    "club": "Raith Rovers",
+    "stadium": "Stark's Park",
+    "city": "Kirkcaldy",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  },
+  {
+    "club_id": "SCO-0022",
+    "club": "Stenhousemuir",
+    "stadium": "Ochilview Park",
+    "city": "Stenhousemuir",
+    "country": "Scotland",
+    "name_approved": true,
+    "photo": null
+  }
+]
