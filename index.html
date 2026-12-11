@@ -137,7 +137,7 @@ function prepareDiscoveryShare(c,k,xp,miles){
  label(c.club_name,883,58);label(k+' kit  •  '+c.association,936,32,'#D5F5E3');
  box(65,980,455,150,30,'#143D30');box(560,980,455,150,30,'#143D30');
  ctx.textAlign='center';ctx.fillStyle='#FBBF24';ctx.font='bold 54px sans-serif';ctx.fillText(Number(xp).toLocaleString('en-GB')+' XP',292,1048,415);ctx.fillStyle='#A3E635';ctx.fillText(Math.round(miles).toLocaleString('en-GB')+' mi',787,1048,415);ctx.fillStyle='#fff';ctx.font='25px sans-serif';ctx.fillText('KIT XP',292,1095);ctx.fillText('FROM CLUB HOME CITY',787,1095,415);
- label('Can you beat my discovery?',1190,39);label('PLAY FREE  •  #KitHunter',1250,29,'#A3E635');label('othman-svg.github.io/KitHunter/',1290,24);
+ label('Can you beat my discovery?',1190,39);label('PLAY FREE  •  #KitHunter',1250,29,'#A3E635');label('playkithunter.com',1290,24);
  const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));if(!blob)throw Error('Card unavailable');if(generation!==shareGeneration)return;
  const file=new File([blob],'KitHunter-discovery.png',{type:'image/png'}),text='I discovered '+c.club_name+' '+k+' on KitHunter! '+xp+' XP · '+Math.round(miles)+' miles from its home city. https://playkithunter.com/';
  btn.disabled=false;btn.querySelector('span').textContent='Share my discovery';btn.onclick=async()=>{if(navigator.canShare?.({files:[file]})){try{await navigator.share({files:[file],text});return}catch(err){if(err.name==='AbortError')return}}const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=file.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);e('shareHint').textContent='Image saved — upload it to Instagram, WhatsApp or your favourite social app.'};
